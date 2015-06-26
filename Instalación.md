@@ -18,4 +18,9 @@ Se puede ver el proceso aquí descrito en imágenes:
 Ahora ya se habrán importado las tablas usuarios y mikrotiks, en usuarios estarán los parámetros de cada usuario asignado y en mikrotiks podremos establecer distintos equipos con diversos usuarios para su única consulta.
 Configuramos nuestro primer mikrotik, para ello vamos a la tabla usuarios y damos click en insertar, donde llenaremos con los campos nombre, usuario, contraseña e ip.
 ![](http://i60.tinypic.com/2ic5dtd.jpg)
+
+Ahora copiaremos toda la carpeta includes al directorio raíz de wamp en C:\Wamp
+![](http://i57.tinypic.com/2079ufb.jpg)
+Abriremos el archivo variables.php y cambiaremos la contraseña de la base de datos por la que hayamos asignado
+![](http://i59.tinypic.com/2d6tdt0.jpg)
 Una vez insertados iremos a [http://localhost/mikrotik](http://localhost/mikrotik) e ingresaremos sesión con usuario admin y contraseña admin y escogeremos de la lista nuestro mikrotik.
